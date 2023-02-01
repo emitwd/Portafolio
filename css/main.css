@@ -1,0 +1,240 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+::selection {
+    background: rgba(0, 17, 255, 0.048);
+}
+
+.azul{
+    color: #6c87ff;
+}
+
+html, body {
+    height: 100%;
+    background-color: #252525;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+/* header del body */
+
+.header{
+    margin: 1rem;
+    border-radius: 5px;
+    padding: 1rem;
+    background-color: #272727;
+    box-shadow: 0 0 100px 5px rgb(0, 0, 0);
+}
+/* menu del header */
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+
+.navbar .logo a{
+    padding: 1rem;
+    text-decoration: none;
+    font-weight: bolder;
+    font-variant: small-caps;
+    color: #ffffff;
+}
+
+.navbar .menu_links a{
+    padding: .8rem;
+    text-decoration: none;
+    font-weight: 600;
+    font-variant: small-caps;
+    color: #ffffff;
+    position: relative;
+}
+
+.navbar .menu_links a::after{
+    content: '';
+    background-color: #002fff;
+    width: 100%;
+    height: 5px;
+    position: absolute;
+    border-radius: 10px;
+    bottom: 0;
+    left: 0;
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform 1s ease-out;
+}
+
+.navbar .menu_links a:hover::after{
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+
+/* contenedor pricipal */
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container .titulo{
+    width: 500px;
+    padding: .5rem 1rem;
+    border-radius: .3rem;
+    background-color: #292929;
+    color: rgb(255, 255, 255);
+    font-size: medium;
+    font-variant: small-caps;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+/* section sobre mi  */
+
+.container section.about-me{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+}
+
+.container section.about-me .head {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.container section.about-me .head img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: solid 2px #ffffff;
+    margin-bottom: 10px;
+}
+.container section.about-me .head h4{
+    color: #fff;
+}
+
+/* body del section sobre mi */
+
+.container section.about-me .body{
+    display: flex;
+    flex-direction: column;
+}
+.container section.about-me .body .desc{
+    font-family: monospace;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 1rem;
+}
+.container section.about-me .body .porcentajes{
+    background-color: #96969648;
+    font-family: monospace;
+    color: #fff;
+}
+
+.container section.about-me .body .porcentajes div{
+    display: flex;
+    align-items: center;
+    position: relative;
+    border: solid 0.1px #ffffff2c;
+    padding: .5rem 1rem;
+}
+
+.container section.about-me .body .porcentajes div p, 
+.container section.about-me .body .porcentajes div img{
+    z-index: 10;
+}
+.container section.about-me .body .porcentajes div.html::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #002fff;
+    transform: scaleX(0);
+    transform-origin: bottom left;
+    animation: porcentajes 1s ease-out forwards;
+}
+
+.container section.about-me .body .porcentajes div.css::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    background-color: #002fff;
+    transform: scaleX(0);
+    transform-origin: bottom left;
+    animation: porcentajes 1s ease-out forwards;
+}
+
+.container section.about-me .body .porcentajes div.javascript::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 10%;
+    height: 100%;
+    background-color: #002fff;
+    transform: scaleX(0);
+    transform-origin: bottom left;
+    animation: porcentajes 1s ease-out forwards;
+}
+
+.container section.about-me .body .porcentajes div.python::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40%;
+    height: 100%;
+    background-color: #002fff;
+    transform: scaleX(0);
+    transform-origin: bottom left;
+    animation: porcentajes 1s ease-out forwards;
+}
+
+.container section.about-me .body .porcentajes div.sql::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 10%;
+    height: 100%;
+    background-color: #002fff;
+    transform: scaleX(0);
+    transform-origin: bottom left;
+    animation: porcentajes 2s ease-out forwards;
+}
+
+@keyframes porcentajes {
+    100%{
+        transform: scaleX(1);
+        background-color: #00115e;
+    }
+}
+
+/* section proyectos  */
+.container section.projects{
+    display: flex;
+    flex-direction: column;
+    display: none;
+}
+.container section.projects .project{
+    display: flex;
+    flex-direction: column;
+}
+.container section.projects .project img{
+    height: 100px;
+}
+
