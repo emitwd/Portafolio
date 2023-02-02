@@ -142,6 +142,7 @@ body {
     margin-bottom: 1rem;
 }
 
+/* porcentajes animados */
 .container section.about-me .body .porcentajes {
     background-color: #96969648;
     font-family: monospace;
@@ -161,70 +162,26 @@ body {
     z-index: 10;
 }
 
-.container section.about-me .body .porcentajes div.html::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: #002fff;
-    transform: scaleX(0);
-    transform-origin: bottom left;
-    animation: porcentajes 1s ease-out forwards;
-}
-
-.container section.about-me .body .porcentajes div.css::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 50%;
-    height: 100%;
-    background-color: #002fff;
-    transform: scaleX(0);
-    transform-origin: bottom left;
-    animation: porcentajes 1s ease-out forwards;
-}
-
-.container section.about-me .body .porcentajes div.javascript::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 10%;
-    height: 100%;
-    background-color: #002fff;
-    transform: scaleX(0);
-    transform-origin: bottom left;
-    animation: porcentajes 1s ease-out forwards;
-}
-
-.container section.about-me .body .porcentajes div.python::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 40%;
-    height: 100%;
-    background-color: #002fff;
-    transform: scaleX(0);
-    transform-origin: bottom left;
-    animation: porcentajes 1s ease-out forwards;
-}
-
+.container section.about-me .body .porcentajes div.html::after,
+.container section.about-me .body .porcentajes div.css::after,
+.container section.about-me .body .porcentajes div.javascript::after,
+.container section.about-me .body .porcentajes div.python::after,
 .container section.about-me .body .porcentajes div.sql::after {
     content: '';
     position: absolute;
     bottom: 0;
     left: 0;
-    width: 10%;
     height: 100%;
-    background-color: #002fff;
     transform: scaleX(0);
     transform-origin: bottom left;
-    animation: porcentajes 2s ease-out forwards;
+    animation: porcentajes 1s ease-out forwards;
+    background-color: #002fff;
 }
+.container section.about-me .body .porcentajes div.html::after { width: 100%; }
+.container section.about-me .body .porcentajes div.css::after { width: 50%; }
+.container section.about-me .body .porcentajes div.javascript::after { width: 10%; }
+.container section.about-me .body .porcentajes div.python::after { width: 40%; }
+.container section.about-me .body .porcentajes div.sql::after { width: 10%; }
 
 @keyframes porcentajes {
     100% {
@@ -237,6 +194,7 @@ body {
 .container section.projects {
     display: flex;
     flex-direction: column;
+    display: none;
 }
 
 .container section.projects .project {
@@ -307,7 +265,7 @@ body {
 
     /* contenedor pricipal */
     .container {
-        margin: 1rem 0;
+        margin: 1rem .5rem;
     }
 
     .container .titulo {
