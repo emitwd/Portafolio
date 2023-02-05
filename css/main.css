@@ -157,7 +157,11 @@ body {
     z-index: 10;
 }
 
-.container section.about-me .body .porcentajes div {
+.container section.about-me .body .porcentajes div.html::after,
+.container section.about-me .body .porcentajes div.css::after,
+.container section.about-me .body .porcentajes div.javascript::after,
+.container section.about-me .body .porcentajes div.python::after,
+.container section.about-me .body .porcentajes div.sql::after {
     content: '';
     position: absolute;
     bottom: 0;
