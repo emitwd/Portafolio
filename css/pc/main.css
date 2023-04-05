@@ -2,7 +2,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    font-family: monospace sans-serif;
+    font-family: sans-serif;
 }
 
 ::selection {
@@ -48,13 +48,14 @@ body {
 .navbar .logo a {
     padding: 1rem;
     text-decoration: none;
-
+    
     color: #ffffff;
 }
 
 .navbar .menu_links a {
     padding: .5rem;
     text-decoration: none;
+    text-transform: uppercase;
     color: #ffffff;
 }
 
@@ -78,6 +79,8 @@ body {
     margin-bottom: 1rem;
     font-size: small;
 }
+
+
 
 /* section sobre mi  */
 
@@ -119,7 +122,7 @@ body {
     margin-bottom: 1rem;
 }
 
-/* porcentajes animados */
+/* herramientas */
 .container section.about-me .body .porcentajes {
     display: flex;
     background-color: #96969648;
@@ -135,30 +138,14 @@ body {
     border: 1px solid #000000;
 }
 
-.container section.about-me .body .porcentajes div p,
-.container section.about-me .body .porcentajes div img {
-    z-index: 10;
-}
 
-.container section.about-me .body .porcentajes div::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    height: 100%;
-    transform: scaleX(1);
-    transform-origin: bottom left;
-    animation: porcentajes 1s .7s ease forwards;
-    background-color: #a200b1;
-    width: 100%;
-}
 
+
+/* section comentarios  */
 
 /* section proyectos  */
 .container section.projects {
     display: flex;
-    flex-direction: column;
-    display: none;
 }
 
 .container section.projects .project {
@@ -167,27 +154,6 @@ body {
     position: relative;
 }
 
-.container section.projects .project::before {
-    color: white;
-    content: 'Ver mas';
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: #000000cb;
-    position: absolute;
-    transform: scaleX(0);
-    transform-origin: 0;
-    transition: all 1s;
-
-}
-
-.container section.projects .project:hover::before {
-    transform: scaleX(1);
-}
 
 .container section.projects .project img {
     width: 100%;
@@ -201,52 +167,3 @@ body {
     background: #292929;
 }
 
-@media screen and (max-width: 650px) {
-    /* header del body */
-
-    .header {
-        height: 100px;
-        padding: 0;
-        margin-bottom: 1rem;
-    }
-
-    /* menu del header */
-    .navbar {
-        flex-direction: column;
-        align-items: center;
-        justify-content: space-between;
-        padding: 1rem 0;
-    }
-
-    .navbar .menu_links {
-        margin: 1rem 0;
-    }
-
-    .navbar .menu_contacto {
-        display: none;
-    }
-
-
-    /* contenedor pricipal */
-    .container {
-        margin: 1rem 2rem;
-    }
-
-    .container .titulo {
-        width: 60%;
-        min-width: 250px;
-        font-size: small;
-        margin-bottom: 1rem;
-    }
-
-    /* porcentajes animados */
-    .container section.about-me .body .porcentajes {
-        display: flex;
-        flex-direction: column;
-        background-color: #96969648;
-        color: #fff;
-        
-    }
-
-
-}
